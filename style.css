@@ -1,0 +1,239 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Outfit", sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    /* background-color: #9BC264; */
+    background-color: black;
+}
+
+header {
+    height: 12%;
+}
+
+.title {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.maintitle {
+    font-size: 30px;
+    font-weight: 900;
+    /* color: #416D19; */
+    color: #B0E4CC;
+    font-style: italic;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mainlogo {
+    background-image: url("MAINLOGO.png");
+    height: 100%;
+    width: 75px;
+    background-size: cover;
+}
+
+main {
+    height: 88%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.mainArea {
+    width: 96%;
+    height: 70%;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mainAreatitle {
+    height: 12%;
+    width: 85%;
+    font-size: 33px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+
+    /* background-color: #D70654; */
+    background-color: #285A48;
+    box-shadow: 8px 8px 6px rgb(0, 0, 0, 0.3);
+    color: rgb(62, 17, 17);
+    border-radius: 12px;
+    color: aliceblue;
+
+}
+
+.opt {
+    height: 90%;
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* gap: 20px; */
+    /* background-color: #4D2B8C; */
+    border-radius: 12px;
+    flex-wrap: wrap;
+}
+
+.grid {
+    width: 26%;
+    height: 86%;
+    background-color: #408A71;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 8px 8px 6px rgb(0, 0, 0, 0.3);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.grid:hover {
+    cursor: pointer;
+    filter: contrast(0.7);
+}
+
+.grid:active {
+    box-shadow: 10px 10px 6px rgb(0, 0, 0, 0.5);
+    border: 3px solid grey;
+
+}
+
+#rock {
+    background-image: url("ROCK.png");
+    background-size: cover;
+    background-position: center;
+}
+
+
+#paper {
+    background-image: url("PAPER.png");
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+#scissor {
+    background-image: url("SCISSOR.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.label {
+    width: 237px;
+    height: 15%;
+    padding-left: 44px;
+    padding-right: 40px;
+    text-align: center;
+    margin-right: 20px;
+    font-size: 20px;
+    font-weight: 800;
+    color: #B0E4CC;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+.details {
+    width: 85%;
+    height: 20%;
+}
+
+.scoretitle {
+    height: 25%;
+    width: 100%;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 25px;
+    font-weight: 800;
+    font-style: italic;
+
+}
+
+.score {
+    height: 30%;
+    width: 99%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    gap: 10px;
+}
+
+.score-details {
+    width: 50%;
+    height: 96%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: pink;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.reset {
+    height: 38%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+
+.reset-button {
+    background-color: rgb(168, 57, 92);
+    height: 80%;
+    width: 13%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.reset-button:active {
+    box-shadow: 3px 5px 15px rgb(255, 255, 255, 0.4);
+    border: 1px solid grey;
+}
+
+.reset-button:hover {
+    cursor: pointer;
+    filter: contrast(0.8);
+}
+
+
+.winner-update {
+    height: 25%;
+    width: 100%;
+    background-color: rgb(168, 57, 92);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 25px;
+    font-weight: 800;
+    font-style: italic;
+    transition: all 0.5s ease-in-out;
+}
